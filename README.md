@@ -93,7 +93,7 @@ Through this project, I gained practical experience in:
 ## 8. Project Links
 
 - **GitHub Repository:** https://github.com/Vaishnavi-V12/BridalGlow
-- **Live Website:** [Add Live Website URL]
+- **Live Website:** https://bridalglow.netlify.app/
 - **YouTube Demonstration:** [Add Video URL]
 - **Task link:** https://www.freeinternships.in/blog/
 
